@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+ddgs
+trafilatura
+langchain
+langchain-huggingface
+transformers
+torch
+pydantic
+bs4
+aiohttp
